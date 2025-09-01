@@ -1,0 +1,46 @@
+hr {
+    border: none;
+    border-top: 1px solid #8c1818;
+    margin: 20px 0;
+    width: 100%;
+}
+header{
+    background-color: lightpink ;
+    
+}
+h1, h2 {
+    text-align: center;
+    color: #8c1818;
+
+}
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    background:lightblue;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    text-decoration: dotted;
+}
+a:visited {
+    color: purple;
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2.0em;
+    color: black;
+}
+section {
+    background-color: cadetblue;
+
+
+}
+main section {
+    background-color: lightblue;
+}
